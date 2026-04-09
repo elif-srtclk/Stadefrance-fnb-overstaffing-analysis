@@ -177,8 +177,8 @@ Stadefrance-fnb-overstaffing-analysis/
 
 ## 👥 Team
 
-- **Ronan Potier**
 - **Elif Sertcelik**
+- **Ronan Potier**
 - **Anıl Eser**
 
 **Training:** Data Analyst | Liora | February 2026
